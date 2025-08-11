@@ -8,6 +8,6 @@
    npm install
    npm run dev
    ```
-3. Open the URL printed by Vite (usually http://localhost:5173).
+3. Open the URL printed by Vite 
 
 Resume `rtl_dgr.pdf` is included in the archive as `resume.pdf`.
